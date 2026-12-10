@@ -5,7 +5,7 @@ module go.opentelemetry.io/collector/cmd/builder
 go 1.26.9
 
 require (
-	github.com/mackerelio/opentelemetry-collector-mackerel/exporter/mackerelotlpexporter v0.15.2
+	github.com/mackerelio/opentelemetry-collector-mackerel/exporter/mackerelotlpexporter v0.17.0
 	github.com/open-telemetry/opentelemetry-collector-contrib/extension/healthcheckextension v0.166.0
 	github.com/open-telemetry/opentelemetry-collector-contrib/processor/attributesprocessor v0.166.0
 	github.com/open-telemetry/opentelemetry-collector-contrib/processor/resourcedetectionprocessor v0.166.0
@@ -211,8 +211,8 @@ require (
 	go.opentelemetry.io/collector/exporter/exporterhelper v0.166.0 // indirect
 	go.opentelemetry.io/collector/exporter/exporterhelper/xexporterhelper v0.166.0 // indirect
 	go.opentelemetry.io/collector/exporter/exportertest v0.166.0 // indirect
-	go.opentelemetry.io/collector/exporter/otlpexporter v0.155.0 // indirect
-	go.opentelemetry.io/collector/exporter/otlphttpexporter v0.155.0 // indirect
+	go.opentelemetry.io/collector/exporter/otlpexporter v0.165.0 // indirect
+	go.opentelemetry.io/collector/exporter/otlphttpexporter v0.165.0 // indirect
 	go.opentelemetry.io/collector/exporter/xexporter v0.166.0 // indirect
 	go.opentelemetry.io/collector/extension/extensionauth v1.72.0 // indirect
 	go.opentelemetry.io/collector/extension/extensioncapabilities v0.166.0 // indirect
